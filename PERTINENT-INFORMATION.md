@@ -27,7 +27,7 @@ Machine Learning: Robots can improve their performance over time through exposur
 
 Robotics: Advanced mechanical design allows for human-like movement and dexterity.
 
-# GROWTH OF HUMMANOID BOT:
+# * GROWTH OF HUMMANOID BOT:
 
 The growth of humanoid robots has been significant over the past few decades, driven by advancements in technology, increased interest in robotics, and expanding applications across various sectors. Here’s an overview of their development and growth:
 
