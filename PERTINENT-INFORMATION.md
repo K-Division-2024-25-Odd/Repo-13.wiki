@@ -1,4 +1,4 @@
-#  * HUMMANOID BOT
+#  * HUMANOID BOT
 
 Humanoid robots are robotic systems designed to resemble and imitate human appearance and behaviour. Here’s a comprehensive overview of humanoid robots.
 
@@ -27,7 +27,7 @@ Machine Learning: Robots can improve their performance over time through exposur
 
 Robotics: Advanced mechanical design allows for human-like movement and dexterity.
 
-# * GROWTH OF HUMMANOID BOT:
+# * GROWTH OF HUMANOID BOT:
 
 The growth of humanoid robots has been significant over the past few decades, driven by advancements in technology, increased interest in robotics, and expanding applications across various sectors. Here’s an overview of their development and growth:
 
@@ -52,7 +52,7 @@ Robotics continues to expand in various fields, including healthcare, service in
 
 Today, humanoid robots are being designed for a variety of applications, from companionship to complex tasks in various industries, with ongoing research aiming to enhance their capabilities and interactions with humans.
 
-# APPLICATIONS:
+# * APPLICATIONS:
 
 Healthcare:
 
@@ -81,7 +81,7 @@ Home Assistance:
 Smart Home Integration: Acting as central hubs for controlling smart home devices, providing reminders, or engaging in conversations.
 As technology advances, the capabilities and applications of humanoid robots are expected to expand, making them more integrated into daily life and various industries.
 
-# CHALLENGES:
+# * CHALLENGES:
 Challenges
 
 •	Complexity: Designing humanoid robots with human-like flexibility and coordination is technically challenging.
