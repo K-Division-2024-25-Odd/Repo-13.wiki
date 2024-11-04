@@ -1,4 +1,5 @@
-HUMANOID BOT Humanoid robots are robotic systems designed to resemble and imitate human appearance and behaviour. Here’s a comprehensive overview of humanoid robots.
+ # HUMANOID BOT
+ Humanoid robots are robotic systems designed to resemble and imitate human appearance and behaviour. Here’s a comprehensive overview of humanoid robots.
 1)Definition and Characteristics: • Appearance: Humanoid robots typically have a head, torso, arms, and legs, mimicking the human form.
 
 • Movement: They often feature articulated joints, enabling them to perform tasks similar to humans, such as walking, grasping, and gesturing.
@@ -15,9 +16,8 @@ Research Robots: Used primarily in academic and industrial research to explore r
 
 Machine Learning: Robots can improve their performance over time through exposure to new data.
 
-Robotics: Advanced mechanical design allows for human-like movement and dexterity.
+## GROWTH OF HUMANOID BOT:
 
-GROWTH OF HUMANOID BOT: The growth of humanoid robots has been significant over the past few decades, driven by advancements in technology, increased interest in robotics, and expanding applications across various sectors. Here’s an overview of their development and growth:
 1)Historical Context Early Concepts: The idea of humanoid robots dates back to ancient myths and early automata. However, practical developments began in the late 20th century.
 
 First Humanoids: In the 1970s and 1980s, robots like WABOT-1 (developed in Japan) laid foundational work in human-like movement and interaction.
@@ -34,7 +34,8 @@ Robotics continues to expand in various fields, including healthcare, service in
 
 Today, humanoid robots are being designed for a variety of applications, from companionship to complex tasks in various industries, with ongoing research aiming to enhance their capabilities and interactions with humans.
 
-APPLICATIONS: Healthcare:
+ # APPLICATIONS: 
+
 Companionship: Providing social interaction and companionship for elderly patients or individuals with disabilities. Assistance: Helping with daily tasks, monitoring health, and reminding patients to take medications.
 
 Education:
@@ -53,8 +54,7 @@ Home Assistance:
 
 Smart Home Integration: Acting as central hubs for controlling smart home devices, providing reminders, or engaging in conversations. As technology advances, the capabilities and applications of humanoid robots are expected to expand, making them more integrated into daily life and various industries.
 
-CHALLENGES: Challenges
-• Complexity: Designing humanoid robots with human-like flexibility and coordination is technically challenging.
+# CHALLENGES:
 
 • Cost: High development and production costs can limit widespread use.
 
@@ -87,3 +87,9 @@ Ethical Considerations:
 Humanoid robots are a fascinating field within robotics, combining engineering, AI, and human psychology. As technology evolves, their roles in society will likely expand and become more integrated into daily life.
 
 LINKS:
+
+https://youtu.be/aE_J7B-O4VQ?si=rj5WPvLoH9jZAMIh
+
+https://youtu.be/1KJ9v3p_COg?si=YrlHSZLcf5G_YRtm
+
+https://youtu.be/-rHo0PzCPlI?si=8rzLwqAje1J7wksV
