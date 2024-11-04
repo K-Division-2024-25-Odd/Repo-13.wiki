@@ -13,31 +13,6 @@
 
 
 
-Activity-3 (15mins)
+## Activity-3 : Interaction Details
 
-# `Activity3: Interaction Details`
-
-**`> **CONTROLLERS **  **MOVEMENT-D**    ** INDICATORS`****
-
-**`Spatial **         YES               -`
-
-**`Data**              -               YES`
-
-**`Material**          -                -`
-
-****`MOVEMENT **      **CONTROLLING**      **INDICATORS`****
-
-**_`Spatial  **          -                YES`_
-
-**_`Data   **            YES               -`_
-
-**_`Material **          -                 -`_
-
-
- ****`INDICATORS**      **CONTROLLING  **   **MOVEMENT-D`****
-
-**_`Spatial     **           -              -`_
-
-**_`Data **                 YES            YES`_
-
-**_`Material   **            -              -`_
+![image](https://github.com/user-attachments/assets/c833fc90-c62f-43e7-b9c4-6dc5afbbaf88)
