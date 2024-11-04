@@ -8,13 +8,9 @@
 
 ## Activity 2.2: Subsystem List
 
- ** **` SL.NO **       **Subsystem`****
+ 
+![image](https://github.com/user-attachments/assets/f8f53807-b31a-4e05-8a3f-6f696c894caa)
 
-
-
-     1)         CONTROLLERS
-     2)          MOVEMENT         
-     3)         INDICATORS
 
 
 Activity-3 (15mins)
