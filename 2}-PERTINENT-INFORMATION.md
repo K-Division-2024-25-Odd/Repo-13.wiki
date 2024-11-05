@@ -16,7 +16,7 @@ Research Robots: Used primarily in academic and industrial research to explore r
 
 Machine Learning: Robots can improve their performance over time through exposure to new data.
 
-## GROWTH OF HUMANOID BOT:
+# GROWTH OF HUMANOID BOT:
 
 1)Historical Context Early Concepts: The idea of humanoid robots dates back to ancient myths and early automata. However, practical developments began in the late 20th century.
 
