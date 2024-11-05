@@ -86,7 +86,7 @@ Ethical Considerations:
 
 Humanoid robots are a fascinating field within robotics, combining engineering, AI, and human psychology. As technology evolves, their roles in society will likely expand and become more integrated into daily life.
 
-LINKS:
+# LINKS:
 
 https://youtu.be/aE_J7B-O4VQ?si=rj5WPvLoH9jZAMIh
 
