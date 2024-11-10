@@ -1576,8 +1576,6 @@ List of functions:
 2) controlled by command 
 
 3) moves using various mechanism
-|questions|answers|
-|--------||-------|
 
  
 
