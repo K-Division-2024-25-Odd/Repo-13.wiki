@@ -8,7 +8,7 @@
 
 ## Activity 2.2: Subsystem List
 
- |sl.no.|subsystem|
+ |SL.no|SUBSYSTEM|
  |----|----|
  |1|CONTROLLERS|
  |2|MOVEMENT|
@@ -16,21 +16,21 @@
 
 
 # Activity-3: Interaction Details
- |CONTROLLERS|MOVEMENT|INDICATORS|
+ |**CONTROLLERS**|MOVEMENT|INDICATORS|
  |----|----|----|
- |Satial|YES|-|
+ |Spatial|YES|-|
  |Data|-|YES|
  |Material|-|-|
 
 
- |MOVEMENT|CONTROLLING|INDICATORS|
+ |**MOVEMENT**|CONTROLLING|INDICATORS|
  |----|----|----|
  |Spatial|-|YES|
  |Data|YES|-|
  |Material|-|-|
 
 
- |INDICATORS|CONTROLLING|MOVEMENT|
+ |**INDICATORS**|CONTROLLING|MOVEMENT|
  |----|----|----|
  |Spatial|-|-|
  |Data|YES|YES|
