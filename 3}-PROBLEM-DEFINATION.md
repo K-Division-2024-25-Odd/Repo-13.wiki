@@ -1547,17 +1547,17 @@ Version 1.1 : Design an   automatic human mimicking bot of multicolour which loo
   |SR.NO|              OBJECTIVES             |    
  
   | 01  |              MULTICOLOR             |
-  |-----|-------------------------------------|
+  
   | 02  |              MOVABLE                |
-  |-----|-------------------------------------|
+  
   | 03  |       MOTION DETECTING SENSORS      |
-  |-----|-------------------------------------|
+  
   | 05  |             PORTABLE                |
-  |-----|-------------------------------------|
+  
   | 06  |           USER FRIENDLY             |
-  |-----|-------------------------------------|
+ 
   | 07  |          AESTHETIC LOOK             |
-  |-----|-------------------------------------|
+  
 
 
 
