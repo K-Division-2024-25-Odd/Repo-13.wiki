@@ -8,11 +8,30 @@
 
 ## Activity 2.2: Subsystem List
 
- 
-![image](https://github.com/user-attachments/assets/f8f53807-b31a-4e05-8a3f-6f696c894caa)
-
+ |sl.no.|subsystem|
+ |----|----|
+ |1|CONTROLLERS|
+ |2|MOVEMENT|
+ |3|INDICATORS|
 
 
 # Activity-3: Interaction Details
+ |CONTROLLERS|MOVEMENT|INDICATORS|
+ |----|----|----|
+ |Satial|YES|-|
+ |Data|-|YES|
+ |Material|-|-|
 
-![image](https://github.com/user-attachments/assets/c833fc90-c62f-43e7-b9c4-6dc5afbbaf88)
+
+ |MOVEMENT|CONTROLLING|INDICATORS|
+ |----|----|----|
+ |Spatial|-|YES|
+ |Data|YES|-|
+ |Material|-|-|
+
+
+ |INDICATORS|CONTROLLING|MOVEMENT|
+ |----|----|----|
+ |Spatial|-|-|
+ |Data|YES|YES|
+ |Material|-|-|
