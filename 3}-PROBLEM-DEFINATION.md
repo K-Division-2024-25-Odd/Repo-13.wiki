@@ -1545,7 +1545,7 @@ Version 1.1 : Design an   automatic human mimicking bot of multicolour which loo
 
  
   |SR.NO|              OBJECTIVES             |    
-  |-----|-------------------------------------|
+ 
   | 01  |              MULTICOLOR             |
   |-----|-------------------------------------|
   | 02  |              MOVABLE                |
