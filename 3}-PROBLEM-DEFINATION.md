@@ -1538,44 +1538,36 @@ div.WordSection1
 <!--StartFragment-->
 
 
-Version 1.1 : Design an   automatic human mimicking bot of multicolour which looks aesthetically good   and is safe . It is a entertaining and user friendly . 
+Version 1.1 : Design an   automatic human mimicking bot of multicolour which looks aesthetically  good   and is safe . It is a entertaining and user friendly . 
+
+
+#IDENTIFYING LIST OF OBJECTIVES: 
+
+ 
+  |SR.NO|              OBJECTIVES             |    
+  |-----|-------------------------------------|
+  | 01  |              MULTICOLOR             |
+  |-----|-------------------------------------|
+  | 02  |              MOVABLE                |
+  |-----|-------------------------------------|
+  | 03  |       MOTION DETECTING SENSORS      |
+  |-----|-------------------------------------|
+  | 05  |             PORTABLE                |
+  |-----|-------------------------------------|
+  | 06  |           USER FRIENDLY             |
+  |-----|-------------------------------------|
+  | 07  |          AESTHETIC LOOK             |
+  |-----|-------------------------------------|
+
+
+
+
 
 Version1.2 : Desgin an   automatic human mimicking bot of multicolour which looks aesthetically good   and is safe . It is a entertaining and user friendly bot .It is made within   the cost of 3000rupees which comes with the warranty of 2 months . The   dimension of the bot is 20cm*10cm*10cm. The bot works continously for 3hours   which weighs around 1kg. 
 
 Version1.3 : Design an automatic human mimicking bot   of multicolour which looks aesthetically good and is safe. It is a   entertaining and user friendly bot . It is made within the cost of 3000rupees   which comes with the warranty of 2months .The dimension of the bot is   20cm*10cm*10cm. The bot works continously for 3hours which weighs around 1kg.   The bot is controlled by sensors and command. The bot moves through the   various mechanism. 
-
-
-List of objectives:
-
-1) colour of the bot 
-
-2) bot should be fixed or movable 
-
-3) outlook of the bot 
-
-4) user friendly 
+   
  
- 
-List of constraints:
-
-1)cost = 3000
-
-2) warranty = 2 months
-
-3) dimension =20*10*10
-
-4) weight = 1kg 
-
-5) working duration = 3hours
-
-
-List of functions:
-
-1) controlled by sensors 
-
-2) controlled by command 
-
-3) moves using various mechanism
 
 
   
