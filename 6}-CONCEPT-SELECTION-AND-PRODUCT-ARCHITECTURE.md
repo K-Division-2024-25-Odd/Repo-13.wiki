@@ -1,7 +1,24 @@
 # WEIGHTS ASSIGNED TO THE OBJECTIVES :
-![image](https://github.com/user-attachments/assets/e1920f9b-de85-40bd-9a1a-a4eea71ba939)
+ |Objectives|Weights|
+ |-----|-----|
+ |Safety|9|
+ |Ease of use|7|
+ |Portability|5|
+ |Use of standard parts|6|
+ |Cost|6|
+
 # PUGH CHART :
-![image](https://github.com/user-attachments/assets/6815927f-6c26-4476-bdff-40e9041d5a2f)
+ |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|Design 5|
+ |-----|-----|-----|-----|-----|-----|-----|
+ |Safety|9|--|--|Datum|-|+|
+ |Ease of use|7|+|+|Datum|--|++|
+ |Protability|5|++|++|Datum|++|++|
+ |Use of standard parts|6|--|-|Datum|-|-|
+ |Cost|6|+|--|Datum|-|-|
+ |Score(+)||23|17|0|-29|39|
+ |Score(-)||-30|-36|0|16|-6|
+ |Total||-7|-19|0|-13|33|
+
 ## Design-1 -
   ### It consumes more amount of energy and resources ,lack of mechanism and takes much time to start and also has much complications to build.
 ![watsappp design-1](https://github.com/user-attachments/assets/79202104-6f4f-4154-bcf5-f75b10d4abfc)
