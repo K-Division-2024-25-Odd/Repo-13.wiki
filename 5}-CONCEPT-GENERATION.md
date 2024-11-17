@@ -1,5 +1,5 @@
 # FUNCTIONS FROM USERS PERSPECTIVE
-    <html xmlns:o="urn:schemas-microsoft-com:office:office"
+
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -773,4 +773,11 @@ div.WordSection1
 </body>
 
 </html>
+
+
+
+# MORPHOLOGICAL CHART : 
+
+
+<img width="493" alt="morphological chat 2 " src="https://github.com/user-attachments/assets/dd75b321-f7d5-4ffd-a786-b3d1d7b0e418">
 
