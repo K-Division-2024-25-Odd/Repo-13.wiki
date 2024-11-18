@@ -35,6 +35,13 @@
   ### We have the mechanism which is required and also consumes less energy and works on ESP32 processor and ease of understanding about the bot and it is portable as well.
 ![watsappp design-5](https://github.com/user-attachments/assets/abe6889a-ad9d-441b-938b-431ff5f9afc1)
 # JUSTIFICATION FOR THE SCORES :
+ |Design N0.|Objective|Score Allocated|Justification for the Score|
+ |----|----|----|----|
+ |1|Safety|-|The exposure of the motor mechanism can cause harm to the user when operated|
+ ||Ease of use|Ergonomic Design: Comfortable and easy-to-reach controls and interfaces|
+ ||Portability|++|Modular designs with detachable components can facilitate portability|
+ ||Maintenace|-|The age of the robort : Older robots may require more frequent maintenance than newer robots|
+ ||Cost|+|These robots are more sophisticated,capable of handling complex tasks and working in hazardous environments|
 ![image](https://github.com/user-attachments/assets/bd51f5dc-2571-45a6-a453-a5bcc37d2416)
 ![image](https://github.com/user-attachments/assets/48194b77-e068-4e75-87e0-63da6ddc0b95)
 ![image](https://github.com/user-attachments/assets/f4e7ca6f-4e84-4c2d-baa4-a36f03556f80)
