@@ -37,12 +37,28 @@
 # JUSTIFICATION FOR THE SCORES :
  |Design N0.|Objective|Score Allocated|Justification for the Score|
  |----|----|----|----|
- |1|Safety|-|The exposure of the motor mechanism can cause harm to the user when operated|
- ||Ease of use|Ergonomic Design: Comfortable and easy-to-reach controls and interfaces|
+ |**1**|Safety|-|The exposure of the motor mechanism can cause harm to the user when operated|
+ ||Ease of use|+|Ergonomic Design: Comfortable and easy-to-reach controls and interfaces|
  ||Portability|++|Modular designs with detachable components can facilitate portability|
  ||Maintenace|-|The age of the robort : Older robots may require more frequent maintenance than newer robots|
  ||Cost|+|These robots are more sophisticated,capable of handling complex tasks and working in hazardous environments|
-![image](https://github.com/user-attachments/assets/bd51f5dc-2571-45a6-a453-a5bcc37d2416)
-![image](https://github.com/user-attachments/assets/48194b77-e068-4e75-87e0-63da6ddc0b95)
-![image](https://github.com/user-attachments/assets/f4e7ca6f-4e84-4c2d-baa4-a36f03556f80)
-
+ |**2**|Safety|-|Develop and test software rigorously to minimize the risk of software bugs or errors|
+ ||Ease of use|+|Redundancy: Incorporate redundant systems for critical components to ensure functionality in case of failures|
+ ||Portability|++|Battery-powered robots offer greater flexibility than those tethered to a power source|
+ ||Maintenace|-|A well-maintained robot with a history of regular inspections and repairs might receive higher scores|
+ ||Cost|-|These are typically used for repetitive tasks like welding, assembly, and painting|
+ |**3**|Safety|Datum|Provide comprehensive training to operators to ensure they can operate the robot safely and effectively|
+ ||Ease of use |Datum |Easy-to-understand manuals and tutorials|
+ ||Portability |Datum |Wireless control allows for easier movement and deployment|
+ ||Maintenace |Datum |Standard parts are typically mass-produced, which drives down their unit cost. This can lead to significant savings in manufacturing expenses|
+ ||Cost |Datum |More complex robots with advanced features and capabilities will generally cost more|
+ |**4**|Safety|-|Use safety enclosures or barriers to isolate the robot from humans, especially in hazardous environments|
+ ||Ease of use|--|Thorough training programs for users of all skill levels|
+ ||Portability|++|Battery-powered robots offer greater flexibility than those tethered to a power source|
+ ||Use of standard parts|+|Standard parts are designed to fit together easily, allowing for quicker assembly and integration into the robot|
+ ||Cost||These robots are used in industries like healthcare, agriculture, and logistics|
+ |**5**|Safety|-|The commands given to the bot is transmitted via signals and scans the data without any glitches and ensures safety of the user|
+ ||Ease of use|++| Easy-to-understand manuals and operate|
+ ||Portability|++|Wireless control allows for easier movement and deployment|
+ ||Use of standard parts|+|Standard parts are designed to fit together easily, allowing for quicker assembly and integration into the robot|
+ ||Cost|-|The regular maintenance of the bot because of its delicate mechanism system|
