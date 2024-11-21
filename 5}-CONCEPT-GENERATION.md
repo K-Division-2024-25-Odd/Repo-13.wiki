@@ -2316,5 +2316,9 @@ div.WordSection1
 
 # Morphological chart
 ![WhatsApp Image 2024-11-21 at 07 17 08_5098ab25](https://github.com/user-attachments/assets/261f8c0b-1003-46b1-b124-8f880c73752c)
+ 
+#Function tree
+![WhatsApp Image 2024-11-21 at 07 42 39_aa96ef5d](https://github.com/user-attachments/assets/13d9db3a-81ff-426c-879c-826476715595)
+
 
 
