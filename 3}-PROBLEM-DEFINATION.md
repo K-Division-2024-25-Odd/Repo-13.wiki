@@ -1,3 +1,4 @@
+#3.1 QUESTION AND ANSWER
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -1541,7 +1542,7 @@ div.WordSection1
 Version 1.1 : Design an   automatic human mimicking bot of multicolour which looks aesthetically  good   and is safe . It is a entertaining and user friendly . 
 
 
-IDENTIFYING LIST OF OBJECTIVES: 
+#3.2 IDENTIFYING CLIENT'S OBJECTIVES: 
 
  <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
