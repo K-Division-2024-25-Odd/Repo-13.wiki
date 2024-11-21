@@ -2311,18 +2311,3 @@ div.WordSection1
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-
-  |   | CONCEPT   DESIGN |   |   |   |  
--- | -- | -- | -- | -- | -- | --
-Serial   No. | Subfunctions | Concept   1 | Concept   2 | Concept   3 | Concept   4 | Concept   5
-1 | CONTROLLERS | Voice | Infrared   sensor | Ultra-sonic   sensor | Coolant   sensor | Hand   gesture
-2 | MOTION | TT-gear   motor | servo   motor | motor   driver shield | TT-gear   motor | Hand   gesture
-3 | INDICATORS | sound | light   blink | Notification | sound | Hand   gesture
-4 | DETECTORS | fire | hand   gesture | Obstacles | Water   detector | Hand   gesture
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
