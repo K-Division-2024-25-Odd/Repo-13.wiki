@@ -2365,19 +2365,19 @@ div.WordSection1
  |Total||-7|-19|0|-13|33|
 
 ## Design-1 -
-  ### It consumes more amount of energy and resources ,lack of mechanism and takes much time to start and also has much complications to build.
+  It consumes more amount of energy and resources ,lack of mechanism and takes much time to start and also has much complications to build.
 ![watsappp design-1](https://github.com/user-attachments/assets/79202104-6f4f-4154-bcf5-f75b10d4abfc)
 ## Design-2 -
-   ### Absence of mechanism as preferred more usage of materials requires more power to move with additional power source and also has complication to understand
+   Absence of mechanism as preferred more usage of materials requires more power to move with additional power source and also has complication to understand
 ![watsappp design-2](https://github.com/user-attachments/assets/634c8d7f-59fd-4b6a-a71a-6da03a2930ed)
 ## Design-3 -
-  ### It works on aurdino processor and has complicated programm as well as mechanism and comparatively costs more.
+   It works on aurdino processor and has complicated programm as well as mechanism and comparatively costs more.
 ![watsappp design-3](https://github.com/user-attachments/assets/c34480d3-ae49-4e71-837b-ce60884360ac)
 ## Design-4 -
-  ### Absence of mechanism which is required to construct the bot also it is not portable and consumes more energy.
+  Absence of mechanism which is required to construct the bot also it is not portable and consumes more energy.
 ![watsappp design-4](https://github.com/user-attachments/assets/e4675f6e-2957-4ec0-9c11-c653bd7ac243)
 ## Design-5 -
-  ### We have the mechanism which is required and also consumes less energy and works on ESP32 processor and ease of understanding about the bot and it is portable as well.
+  We have the mechanism which is required and also consumes less energy and works on ESP32 processor and ease of understanding about the bot and it is portable as well.
 ![watsappp design-5](https://github.com/user-attachments/assets/abe6889a-ad9d-441b-938b-431ff5f9afc1)
 # JUSTIFICATION FOR THE SCORES :
  |Design N0.|Objective|Score Allocated|Justification for the Score|
