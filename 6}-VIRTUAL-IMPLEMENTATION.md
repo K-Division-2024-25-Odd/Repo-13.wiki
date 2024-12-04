@@ -1,0 +1,10 @@
+# 6.1 2D-SKETCHES
+
+## Sketch-1: ( Gear )
+![WhatsApp Image 2024-12-04 at 23 09 45_e2a5be86](https://github.com/user-attachments/assets/8b5d6e79-757f-4e7c-bad7-e38f12e02dd1)
+## Sketch-2: ( Body of the bot )
+![WhatsApp Image 2024-12-04 at 23 09 45_dadc71da](https://github.com/user-attachments/assets/4793bc3c-a88d-4ced-859e-e55624d19838)
+## Sketch-3: ( Chain )
+![WhatsApp Image 2024-12-04 at 23 09 45_dc0569f0](https://github.com/user-attachments/assets/bdfdf6dc-f895-41df-b2e2-03029fe4927e)
+## Sketch-4: ( Sprockets and linkage rods )
+![WhatsApp Image 2024-12-04 at 23 09 44_28a4dd67](https://github.com/user-attachments/assets/610d8141-da84-48d6-9538-8acd15732b91)
