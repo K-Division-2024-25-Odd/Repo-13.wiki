@@ -11,7 +11,7 @@
  |Total||-7|-19|0|-13|33|
 
 ## 5.1: JUSTIFICATION FOR SCORES GIVEN
-# JUSTIFICATION FOR THE SCORES :
+
  |Design N0.|Objective|Score Allocated|Justification for the Score|
  |----|----|----|----|
  |**1**|Safety|-|The exposure of the motor mechanism can cause harm to the user when operated|
