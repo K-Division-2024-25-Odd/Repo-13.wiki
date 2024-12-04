@@ -1,4 +1,4 @@
-# 6.1 2D-SKETCHES
+# 6.1: 2D-SKETCHES
 
 ## Sketch-1: ( Gear )
 ![WhatsApp Image 2024-12-04 at 23 09 45_e2a5be86](https://github.com/user-attachments/assets/8b5d6e79-757f-4e7c-bad7-e38f12e02dd1)
@@ -8,3 +8,9 @@
 ![WhatsApp Image 2024-12-04 at 23 09 45_dc0569f0](https://github.com/user-attachments/assets/bdfdf6dc-f895-41df-b2e2-03029fe4927e)
 ## Sketch-4: ( Sprockets and linkage rods )
 ![WhatsApp Image 2024-12-04 at 23 09 44_28a4dd67](https://github.com/user-attachments/assets/610d8141-da84-48d6-9538-8acd15732b91)
+
+# 6.2: 3D-MODELS OF THE PARTS
+
+## Model-1: ( Gear )
+![Screenshot 2024-11-13 161037](https://github.com/user-attachments/assets/854f5ad6-2f9f-409a-8066-12767a71a1ab)
+## Model-2: ( Sprocket )
