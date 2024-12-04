@@ -1542,7 +1542,7 @@ div.WordSection1
 Version 1.1 : Design an   automatic human mimicking bot of multicolour which looks aesthetically  good   and is safe . It is a entertaining and user friendly . 
 
 
-#3.2 IDENTIFYING CLIENT'S OBJECTIVES: 
+#3.2 IDENTIFYING OBJECTIVES: 
 
  <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -2347,7 +2347,7 @@ SR.NO | OBJECTIVES
 
 Version1.2 : Desgin an   automatic human mimicking bot of multicolour which looks aesthetically good   and is safe . It is a entertaining and user friendly bot .It is made within   the cost of 3000rupees which comes with the warranty of 2 months . The   dimension of the bot is 20cm*10cm*10cm. The bot works continously for 3hours   which weighs around 1kg. 
 
-IDENTIFYING THE LIST OF CONSTRAINTS:
+IDENTIFYING CONSTRAINTS:
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
