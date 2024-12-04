@@ -2347,7 +2347,7 @@ SR.NO | OBJECTIVES
 
 Version1.2 : Desgin an   automatic human mimicking bot of multicolour which looks aesthetically good   and is safe . It is a entertaining and user friendly bot .It is made within   the cost of 3000rupees which comes with the warranty of 2 months . The   dimension of the bot is 20cm*10cm*10cm. The bot works continously for 3hours   which weighs around 1kg. 
 
-IDENTIFYING CONSTRAINTS:
+#3.3 IDENTIFYING CONSTRAINTS:
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -3153,7 +3153,7 @@ SR.NO | CONSTRAINTS
 Version1.3 : Design an automatic human mimicking bot   of multicolour which looks aesthetically good and is safe. It is a   entertaining and user friendly bot . It is made within the cost of 3000rupees   which comes with the warranty of 2months .The dimension of the bot is   20cm*10cm*10cm. The bot works continously for 3hours which weighs around 1kg.   The bot is controlled by sensors and command. The bot moves through the   various mechanism. 
 
 
-IDENTIFYING THE FUNCTIONS:
+#3.4 IDENTIFYING THE FUNCTIONS:
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
