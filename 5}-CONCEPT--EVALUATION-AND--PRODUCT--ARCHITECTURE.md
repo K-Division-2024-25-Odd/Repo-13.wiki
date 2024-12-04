@@ -783,6 +783,10 @@ Serial   No. | Subfunctions | Concept   1 | Concept   2 | Concept   3 | Concept 
 
 
 <!--EndFragment-->
+
+## 5.2: SELECTED DESIGN
+![WhatsApp Image 2024-10-25 at 10 23 20_59d5b711](https://github.com/user-attachments/assets/016a5673-8739-4c1f-9c95-12de76caf8ce)
+
 </body>
 
 </html>
@@ -1547,35 +1551,36 @@ div.WordSection1
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-
+# PRODUCT ARCHITECTURE
  
-## 5.4: Function Clustering
+## 5.3: Function Clustering
+![finall](https://github.com/user-attachments/assets/759efe6e-6ef6-4af5-8c8d-b90e8f3761fe)
 
-## 5.5: Subsystem List
+## 5.4: Subsystem List
 
  |SL.no|SUBSYSTEM|
  |----|----|
  |1|CONTROLLERS|
- |2|MOVEMENT|
+ |2|MOTION|
  |3|INDICATORS|
 
 
-## 5.6: Interaction Between Sub-systems
- |**CONTROLLERS**|MOVEMENT|INDICATORS|
+## 5.5: Interaction Between Sub-systems
+ |**CONTROLLERS**|MOTION|INDICATORS|
  |----|----|----|
  |Spatial|YES|-|
  |Data|-|YES|
  |Material|-|-|
 
 
- |**MOVEMENT**|CONTROLLING|INDICATORS|
+ |**MOTION**|CONTROLLING|INDICATORS|
  |----|----|----|
  |Spatial|-|YES|
  |Data|YES|-|
  |Material|-|-|
 
 
- |**INDICATORS**|CONTROLLING|MOVEMENT|
+ |**INDICATORS**|CONTROLLING|MOTION|
  |----|----|----|
  |Spatial|-|-|
  |Data|YES|YES|
