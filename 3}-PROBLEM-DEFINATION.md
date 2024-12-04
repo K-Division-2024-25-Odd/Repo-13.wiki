@@ -1,4 +1,4 @@
-#3.1 QUESTION AND ANSWER
+  # 3.1 QUESTION AND ANSWER:
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
@@ -1539,10 +1539,11 @@ div.WordSection1
 <!--StartFragment-->
 
 
+   # NEED STATEMENT:
+   # # PROBLEM DEFINATION VERSION 1.1 
 Version 1.1 : Design an   automatic human mimicking bot of multicolour which looks aesthetically  good   and is safe . It is a entertaining and user friendly . 
 
 
-#3.2 IDENTIFYING OBJECTIVES: 
 
  <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -2326,7 +2327,7 @@ table.MsoTableGrid
 
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
-
+   # #3.2 IDENTIFYING CLIENT'S OBJECTIVES :
 
 SR.NO | OBJECTIVES
 -- | --
@@ -2343,11 +2344,11 @@ SR.NO | OBJECTIVES
 
 </html>
  
-  
+  # # PROBLEM DEFINATION VERSION 1.2  
 
 Version1.2 : Desgin an   automatic human mimicking bot of multicolour which looks aesthetically good   and is safe . It is a entertaining and user friendly bot .It is made within   the cost of 3000rupees which comes with the warranty of 2 months . The   dimension of the bot is 20cm*10cm*10cm. The bot works continously for 3hours   which weighs around 1kg. 
 
-#3.3 IDENTIFYING CONSTRAINTS:
+
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -3132,7 +3133,9 @@ table.MsoTableGrid
 
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
+  
 
+   # #3.3 IDENTIFING CLIENT'S CONSTRAINTS:
 
 SR.NO | CONSTRAINTS
 -- | --
@@ -3149,11 +3152,12 @@ SR.NO | CONSTRAINTS
 
 </html>
 
-
+   
+  # # PROBLEM DEFINATION VERSION 1.3 
 Version1.3 : Design an automatic human mimicking bot   of multicolour which looks aesthetically good and is safe. It is a   entertaining and user friendly bot . It is made within the cost of 3000rupees   which comes with the warranty of 2months .The dimension of the bot is   20cm*10cm*10cm. The bot works continously for 3hours which weighs around 1kg.   The bot is controlled by sensors and command. The bot moves through the   various mechanism. 
 
 
-#3.4 IDENTIFYING THE FUNCTIONS:
+
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -3938,10 +3942,11 @@ table.MsoTableGrid
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
 
+  # #3.4 IDENTIFYING CLIENT'S FUNCTIONS  
 
 SR.NO | FUNCTIONS
 -- | --
-1 | Controlled by sesonrs
+1 | Controlled by sensors
 2 | Controlled by command
 3 | Moves using variable mechasniam
 
