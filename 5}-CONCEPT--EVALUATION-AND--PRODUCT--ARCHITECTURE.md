@@ -1,15 +1,19 @@
+# PUGH CHART :
+ |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|Design 5|
+ |-----|-----|-----|-----|-----|-----|-----|
+ |Safety|9|--|--|Datum|-|+|
+ |Ease of use|7|+|+|Datum|--|++|
+ |Protability|5|++|++|Datum|++|++|
+ |Use of standard parts|6|--|-|Datum|-|-|
+ |Cost|6|+|--|Datum|-|-|
+ |Score(+)||23|17|0|-29|39|
+ |Score(-)||-30|-36|0|16|-6|
+ |Total||-7|-19|0|-13|33|
+
 ## 5.1: JUSTIFICATION FOR SCORES GIVEN
 </body>
 
 </html>
-
-
-
-#CONCEPT DESIGN: 
-
-
-
-
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -1543,8 +1547,7 @@ div.WordSection1
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-# Morphological chart
-![WhatsApp Image 2024-11-21 at 07 17 08_5098ab25](https://github.com/user-attachments/assets/261f8c0b-1003-46b1-b124-8f880c73752c)
+
  
 #Function tree
 ![WhatsApp Image 2024-11-21 at 07 42 39_aa96ef5d](https://github.com/user-attachments/assets/13d9db3a-81ff-426c-879c-826476715595)
