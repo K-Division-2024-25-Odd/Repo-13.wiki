@@ -2322,35 +2322,7 @@ div.WordSection1
 ![WhatsApp Image 2024-11-21 at 07 17 08_5098ab25](https://github.com/user-attachments/assets/261f8c0b-1003-46b1-b124-8f880c73752c)
  
 
-## Activity 2.2: Subsystem List
 
- |SL.no|SUBSYSTEM|
- |----|----|
- |1|CONTROLLERS|
- |2|MOVEMENT|
- |3|INDICATORS|
-
-
-# Activity-3: Interaction Details
- |**CONTROLLERS**|MOVEMENT|INDICATORS|
- |----|----|----|
- |Spatial|YES|-|
- |Data|-|YES|
- |Material|-|-|
-
-
- |**MOVEMENT**|CONTROLLING|INDICATORS|
- |----|----|----|
- |Spatial|-|YES|
- |Data|YES|-|
- |Material|-|-|
-
-
- |**INDICATORS**|CONTROLLING|MOVEMENT|
- |----|----|----|
- |Spatial|-|-|
- |Data|YES|YES|
- |Material|-|-|
 
 # PUGH CHART :
  |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|Design 5|
