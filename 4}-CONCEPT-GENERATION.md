@@ -1,6 +1,5 @@
-# Product Architecture-
-#  Activity 2(2.1 & 2.2) -20 mins
-## Activity 2.1: Functional Clustering
+##  4.1: Establishing Function
+##  4.2: Functional Clustering
 
 ![finall](https://github.com/user-attachments/assets/759efe6e-6ef6-4af5-8c8d-b90e8f3761fe)
 
