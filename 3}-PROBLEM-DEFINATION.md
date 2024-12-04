@@ -2327,8 +2327,11 @@ table.MsoTableGrid
 
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
-   # #3.2 IDENTIFYING CLIENT'S OBJECTIVES :
+   
 
+
+
+   # # IDENTIFYTING CLIENT'S OBJECTIVES:
 SR.NO | OBJECTIVES
 -- | --
 1 | multicolour
