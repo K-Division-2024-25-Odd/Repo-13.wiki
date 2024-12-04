@@ -1549,8 +1549,35 @@ div.WordSection1
 
 
  
-#Function tree
-![WhatsApp Image 2024-11-21 at 07 42 39_aa96ef5d](https://github.com/user-attachments/assets/13d9db3a-81ff-426c-879c-826476715595)
+## 5.4: Function Clustering
+
+## 5.5: Subsystem List
+
+ |SL.no|SUBSYSTEM|
+ |----|----|
+ |1|CONTROLLERS|
+ |2|MOVEMENT|
+ |3|INDICATORS|
 
 
+## 5.6: Interaction Between Sub-systems
+ |**CONTROLLERS**|MOVEMENT|INDICATORS|
+ |----|----|----|
+ |Spatial|YES|-|
+ |Data|-|YES|
+ |Material|-|-|
+
+
+ |**MOVEMENT**|CONTROLLING|INDICATORS|
+ |----|----|----|
+ |Spatial|-|YES|
+ |Data|YES|-|
+ |Material|-|-|
+
+
+ |**INDICATORS**|CONTROLLING|MOVEMENT|
+ |----|----|----|
+ |Spatial|-|-|
+ |Data|YES|YES|
+ |Material|-|-|
 
