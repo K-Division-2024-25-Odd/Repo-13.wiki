@@ -2316,6 +2316,8 @@ div.WordSection1
 <body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
 
+
+
 ## 4.4: Morphological chart
 ![WhatsApp Image 2024-11-21 at 07 17 08_5098ab25](https://github.com/user-attachments/assets/261f8c0b-1003-46b1-b124-8f880c73752c)
  
