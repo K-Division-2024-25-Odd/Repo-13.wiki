@@ -22,7 +22,14 @@
 ## Model-5: ( Chain )
 ![Screenshot 2024-11-25 203758 1](https://github.com/user-attachments/assets/93ad9d53-cfb8-4a4a-9ff3-c6728a978ae2)
 
-# 6.5: Bill Of Materials
+# 6.3: Assembling the parts
+
+# 6.4: Circuit Diagram
+![WhatsApp Image 2024-12-05 at 21 57 14_13556ed5](https://github.com/user-attachments/assets/ca763d75-0bb8-4f20-b12e-57925965edba)
+
+# 6.5: Flow-chart
+
+# 6.6: Bill Of Materials
 
  |SL.No|Part Name/drawing|Person Responsible|Material Type|Specification|Qty|Fabrication process if needed|
  |----|----|----|----|----|-----|-----|
