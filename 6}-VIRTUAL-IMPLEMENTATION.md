@@ -21,7 +21,9 @@
 ![image](https://github.com/user-attachments/assets/b7d539cb-bce9-4a67-9580-3bbec0e42062)
 ## Model-5: ( Chain )
 ![Screenshot 2024-11-25 203758 1](https://github.com/user-attachments/assets/93ad9d53-cfb8-4a4a-9ff3-c6728a978ae2)
+
 #6.5 Bill Of Materials
+
  |SL.No|Part Name/drawing|Person Responsible|Material Type|Specification|Qty|Fabrication process if needed|
  |----|----|----|----|----|-----|-----|
  |1|Container||Acrylic sheets|(140x90x120)cm|1|Laser cutting and bending|
