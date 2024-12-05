@@ -21,5 +21,20 @@
 ![image](https://github.com/user-attachments/assets/b7d539cb-bce9-4a67-9580-3bbec0e42062)
 ## Model-5: ( Chain )
 ![Screenshot 2024-11-25 203758 1](https://github.com/user-attachments/assets/93ad9d53-cfb8-4a4a-9ff3-c6728a978ae2)
+#6.5 Bill Of Materials
+ |SL.No|Part Name/drawing|Person Responsible|Material Type|Specification|Qty|Fabrication process if needed|
+ |----|----|----|----|----|-----|-----|
+ |1|Container||Acrylic sheets|(140x90x120)cm|1|Laser cutting and bending|
+ |2|Sprockets||Metal|50mm and 100mm|6|3D printing|
+ |3|Gears||Metal|100mm|4|3D printing|
+ |4|Chains||Metal|240mm|2|--|
+ |5|Micro-controller||OTS component|ESP-32-WROOM|1|--|
+ |6|Breadboard||OTS component|80mm|2|--|
+ |7|Resistors||OTS component|60mm|1|--|
+ |8|Power source||OTS component|100-300 Ac-50/60hz|1|--|
+ |9|Servo-motor||OTS component|SG90, 9g|1|--|
+ |10|Ultra-sonic-sensor||OTS component|HC-SR04|1|--|
+ |11|Jumper-wires||OTS component|M-F and M-M|20|--|
+ |12|Step-motor||OTS component|5V dc|1|--|
 
 
