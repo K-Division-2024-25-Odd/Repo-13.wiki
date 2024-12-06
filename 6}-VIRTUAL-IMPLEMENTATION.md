@@ -27,7 +27,8 @@
 ![WhatsApp Image 2024-12-05 at 21 57 14_13556ed5](https://github.com/user-attachments/assets/ca763d75-0bb8-4f20-b12e-57925965edba)
 
 # 6.4: Flow-chart
-![WhatsApp Image 2024-12-05 at 16 33 14_a57a8046](https://github.com/user-attachments/assets/9b1ebfb4-7fd6-4054-88cf-50e52ca29ef3)
+![WhatsApp Image 2024-12-05 at 17 33 13_145c6043](https://github.com/user-attachments/assets/da1a8356-7f40-4d59-bf3b-9ce7bc35d563)
+
 
 
 # 6.5: Bill Of Materials
