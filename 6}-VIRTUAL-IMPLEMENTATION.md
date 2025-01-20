@@ -48,4 +48,13 @@
  |11|Jumper-wires||OTS component|M-F and M-M|20|--|
  |12|Step-motor||OTS component|5V dc|1|--|
 
+# MOTOR SIZING AND BATTERY SELECTION (MSBS): 
+
+![WhatsApp Image 2025-01-21 at 00 15 29_d74543a8](https://github.com/user-attachments/assets/b0d367dc-5e04-4b9d-b43b-c720206df4b5)
+
+![WhatsApp Image 2025-01-21 at 00 15 30_8b6844b9](https://github.com/user-attachments/assets/659e945c-b7b0-4889-8ae6-6ae91e1ca340)
+
+
+
+
 
