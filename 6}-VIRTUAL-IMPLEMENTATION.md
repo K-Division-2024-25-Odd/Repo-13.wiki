@@ -11,16 +11,16 @@
 
 # 6.2: 3D Modelling
 
-## Model-1: ( Gear )
-![Screenshot 2024-11-13 161037](https://github.com/user-attachments/assets/854f5ad6-2f9f-409a-8066-12767a71a1ab)
-## Model-2: ( Sprocket )
-![Screenshot 2024-12-05 192952](https://github.com/user-attachments/assets/7125459e-e68a-40ef-ab8f-cda2d1b5c46a)
-## Model-3: ( Body )
-![Screenshot 2024-12-05 194514](https://github.com/user-attachments/assets/58fcae8f-f2c0-4484-aafb-1dc9c12ba4ed)
-## Model-4: ( Head )
-![image](https://github.com/user-attachments/assets/b7d539cb-bce9-4a67-9580-3bbec0e42062)
-## Model-5: ( Chain )
-![Screenshot 2024-11-25 203758 1](https://github.com/user-attachments/assets/93ad9d53-cfb8-4a4a-9ff3-c6728a978ae2)
+## Model-1: ( Joint )
+![Screenshot 2025-01-20 194455](https://github.com/user-attachments/assets/64b41093-9abe-49a5-90ab-b2164cab76a1)
+
+## Model-2: ( Clipper )
+![Screenshot 2025-01-20 194426](https://github.com/user-attachments/assets/1652a533-e315-40b0-b25d-5e1a14fecb91)
+
+## Model-3: ( Robotic arm )
+![Screenshot 2025-01-20 194340](https://github.com/user-attachments/assets/e6a1e2f6-1260-457a-bbd4-f651e913918a)
+
+
 
 
 # 6.3: Circuit Diagram
