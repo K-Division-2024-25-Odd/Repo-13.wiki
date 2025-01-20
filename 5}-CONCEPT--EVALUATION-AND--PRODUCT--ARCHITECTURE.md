@@ -42,7 +42,8 @@
 
 
 ## 5.2: SELECTED DESIGN
-![WhatsApp Image 2024-10-25 at 10 23 20_59d5b711](https://github.com/user-attachments/assets/016a5673-8739-4c1f-9c95-12de76caf8ce)
+![WhatsApp Image 2025-01-16 at 17 37 19_eff3ece1](https://github.com/user-attachments/assets/58c5052c-d9a7-450e-84d9-1cb7fe5edaab)
+
 
 </body>
 
