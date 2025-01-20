@@ -2350,4 +2350,5 @@ div.WordSection1
 ![watsappp design-4](https://github.com/user-attachments/assets/e4675f6e-2957-4ec0-9c11-c653bd7ac243)
 ## Design-5 -
   We have the mechanism which is required and also consumes less energy and works on ESP32 processor and ease of understanding about the bot and it is portable as well.
-![watsappp design-5](https://github.com/user-attachments/assets/abe6889a-ad9d-441b-938b-431ff5f9afc1)
+![WhatsApp Image 2025-01-16 at 17 37 19_6d2fc224](https://github.com/user-attachments/assets/eb744c22-002b-4058-b278-623eb87e20a2)
+
