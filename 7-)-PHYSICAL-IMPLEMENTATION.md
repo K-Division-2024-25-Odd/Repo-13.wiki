@@ -1,4 +1,4 @@
-# SPRINT 1 : 
+# 7.1 SPRINT 1 : 
 
 ![WhatsApp Image 2025-01-16 at 16 10 35_74e25ce2](https://github.com/user-attachments/assets/7c113470-662a-4b43-a028-67f7eb6fb8e3)
 
@@ -7,7 +7,7 @@ Base of the bot
 Mechanism used in the subsystem is rotational mechanism.
 The Arm’s base can roatate full 360 degree (stepper motor) allowing it to cover all the directions and the bot itself moves forward and backward (dc motor ) direction . 
 
-# SPRINT 2 : 
+# 7.2 SPRINT 2 : 
 
 ![WhatsApp Image 2025-01-16 at 16 11 47_3c81d45a](https://github.com/user-attachments/assets/e2a7c98e-3fee-4ac7-b4db-6bd5fefd6045)
 
@@ -17,7 +17,7 @@ Mechanism used in the subsystem Gripper mechanism.
 This mechanism can act as the gripper of the bot . It allows the bot to perform tasks such as picking up and holding(servo motor) objects 
 
 
-# SPRINT 3 
+# 7.3 SPRINT 3 
 
 ![WhatsApp Image 2025-01-16 at 16 10 47_077588d4](https://github.com/user-attachments/assets/8185d0f2-1a4c-4a41-8d56-294c149cabab)
 
