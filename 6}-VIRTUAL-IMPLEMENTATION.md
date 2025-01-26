@@ -1,13 +1,15 @@
 # 6.1: 2D-Sketches of all parts
 
-## Sketch-1: ( Gear )
-![WhatsApp Image 2024-12-04 at 23 09 45_e2a5be86](https://github.com/user-attachments/assets/8b5d6e79-757f-4e7c-bad7-e38f12e02dd1)
-## Sketch-2: ( Body of the bot )
-![WhatsApp Image 2024-12-04 at 23 09 45_dadc71da](https://github.com/user-attachments/assets/4793bc3c-a88d-4ced-859e-e55624d19838)
-## Sketch-3: ( Chain )
-![WhatsApp Image 2024-12-04 at 23 09 45_dc0569f0](https://github.com/user-attachments/assets/bdfdf6dc-f895-41df-b2e2-03029fe4927e)
-## Sketch-4: ( Sprockets and linkage rods )
-![WhatsApp Image 2024-12-04 at 23 09 44_28a4dd67](https://github.com/user-attachments/assets/610d8141-da84-48d6-9538-8acd15732b91)
+## Sketch-1:
+![WhatsApp Image 2025-01-26 at 15 53 51_9c52e82a](https://github.com/user-attachments/assets/ab98e877-bb15-42ba-9bd8-c9a785036bf3)
+## Sketch-2:
+![WhatsApp Image 2025-01-26 at 15 53 51_a9319d17](https://github.com/user-attachments/assets/ac5e098a-a6cb-4a1f-aa77-9ada71b05cb5)
+## Sketch-3:
+![WhatsApp Image 2025-01-26 at 15 53 51_6d25883f](https://github.com/user-attachments/assets/532765fa-1842-40ab-978f-9e3ecbd733da)
+## Sketch-4: 
+![WhatsApp Image 2025-01-26 at 15 53 52_ffa4ef8c](https://github.com/user-attachments/assets/3335ff9d-21c3-46f8-afd0-bd618fb254c8)
+## Sketch-5:
+![WhatsApp Image 2025-01-26 at 15 53 52_45131643](https://github.com/user-attachments/assets/c8bdfe86-6698-412e-b8b5-d6305fbb4dae)
 
 # 6.2: 3D Modelling
 
