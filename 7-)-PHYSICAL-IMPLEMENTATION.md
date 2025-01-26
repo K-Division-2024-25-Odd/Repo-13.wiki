@@ -35,7 +35,9 @@ The final prototype is  made by combining all thr sprints to get the working mod
 
 ![Screenshot 2025-01-21 001149](https://github.com/user-attachments/assets/f25f09e9-e134-483c-b68c-feda3bcec962)
 
+# VIDEO DOCUMENTATION :
 
+https://1drv.ms/v/c/98b9f999693a8ef7/EXse25SevYdDt96WvmA-3usBd5RU-0BwKu7Uwj9WS97QFQ?e=2ujJN3
 
 
 
